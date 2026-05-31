@@ -32,11 +32,11 @@ def view_expenses(expenses_list):
         name = expense["name"]
         category = expense["category"]
         amount = expense["amount"]
-        print(f" - {name} ({category}): ${amount:.2f}")
+        print(f" - {name} ({category}):  ₹{amount:.2f}")
         total += amount
 
     print("-" * 25)
-    print(f"Total Spent: ${total:.2f}")
+    print(f"Total Spent:  ₹{total:.2f}")
 
 
 def add_expense(expenses_list):
@@ -45,7 +45,7 @@ def add_expense(expenses_list):
     category = input("Enter category (e.g., Food, Transport): ").strip()
     
     try:
-        amount = float(input("Enter amount spent: $"))
+        amount = float(input("Enter amount spent:  ₹"))
     except ValueError:
         print("❌ Invalid price. Expense not added. Please enter a number next time.")
         return
