@@ -21,7 +21,7 @@ def save_expenses(expenses_list):
     pass
 
 def view_expenses(expenses_list):
-    print("\n--- Current Expenses ---")
+    print("\nCurrent Expenses")
     
     if not expenses_list:
         print("No expenses recorded yet!")
@@ -40,7 +40,7 @@ def view_expenses(expenses_list):
 
 
 def add_expense(expenses_list):
-    print("\n--- Add New Expense ---")
+    print("\nAdd New Expense")
     name = input("Enter expense name (e.g., Lunch): ").strip()
     category = input("Enter category (e.g., Food, Transport): ").strip()
     
@@ -58,7 +58,7 @@ def main():
     expenses = load_expenses()
 
     while True:
-        print("\n=== Personal Budget Tracker ===")
+        print("\n    Personal Budget Tracker     ")
         print("1. View Expenses & Balance")
         print("2. Add an Expense")
         print("3. Save and Exit")
@@ -74,7 +74,7 @@ def main():
             save_expenses(expenses)
             break # Breaks the infinite loop, closing the program
         else:
-            print("❌ Invalid choice. Please enter 1, 2, or 3.")
+            print("Invalid choice. Please enter 1, 2, or 3.")
 
 if  __name__ == "__main__":
     main()
